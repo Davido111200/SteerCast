@@ -2,9 +2,7 @@
 
 # [Neurips 2026] SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting
 
-Van Dai Do, Huu Hiep Nguyen, Minh Hoang Nguyen, Hung Le
-
-**Accepted (poster) at NeurIPS 2026**
+**If you find this project useful, please give us a star🌟**
 
 <!-- TODO: add the paper link once public. -->
 [[Paper]](#) &nbsp; [[Project page]](https://davido111200.github.io/SteerCast/) &nbsp; [[Code]](https://github.com/Davido111200/SteerCast)

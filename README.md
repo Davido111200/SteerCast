@@ -5,7 +5,7 @@
 **If you find this project useful, please give us a star🌟**
 
 <!-- TODO: add the paper link once public. -->
-[[Paper]](#) &nbsp; [[Project page]](https://davido111200.github.io/SteerCast/) &nbsp; [[Code]](https://github.com/Davido111200/SteerCast)
+[[Paper]](https://neurips.cc/virtual/2026/loc/sydney/poster/154457) &nbsp; [[Project page]](https://davido111200.github.io/SteerCast/) &nbsp; [[Code]](https://github.com/Davido111200/SteerCast)
 
 </div>
 

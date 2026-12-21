@@ -168,6 +168,18 @@ is fine-tuned per horizon, so it always uses one database per checkpoint.
 * `--fast_retrieval` computes Euclidean distances with one matrix product instead of one norm per
   entry; it is much faster on large databases but may reorder near-ties.
 
+
+## Citation
+
+@inproceedings{
+do2026steercast,
+title={SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting},
+author={Van Dai Do and Huu Hiep Nguyen and Minh Hoang Nguyen and Hung Le},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=DRNgEw9MBD}
+}
+
 ## Acknowledgements
 
 This code builds on [Time-MoE](https://github.com/Time-MoE/Time-MoE) (model and data utilities),

@@ -171,6 +171,7 @@ is fine-tuned per horizon, so it always uses one database per checkpoint.
 
 ## Citation
 
+```bash
 @inproceedings{
 do2026steercast,
 title={SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting},
@@ -179,6 +180,7 @@ booktitle={The Fortieth Annual Conference on Neural Information Processing Syste
 year={2026},
 url={https://openreview.net/forum?id=DRNgEw9MBD}
 }
+```
 
 ## Acknowledgements
 
